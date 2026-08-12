@@ -1,0 +1,38 @@
+.left {
+    background-image: url("images/hero-image.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    min-height: 570px;
+}
+
+.container {
+    min-height: 500px;
+    border-radius: 20px;
+}
+
+.fade-reveal {
+    animation: revealText 6.5s ease-out;
+}
+
+@keyframes revealText {
+    from {
+        opacity: 0;
+        clip-path: inset(0 100% 0 0);
+    }
+
+    to {
+        opacity: 1;
+        clip-path: inset(0 0 0 0);
+    }
+}
+.link {
+    text-decoration: none;
+}
+.link2 {
+    text-decoration: underline;
+}
+.sign {
+    padding-inline: 15px;
+    font-size: 10px;
+}
